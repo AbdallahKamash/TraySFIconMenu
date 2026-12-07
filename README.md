@@ -8,7 +8,7 @@ SF Icon Menu is a small, fast macOS app for browsing, searching and copying SF S
 ![macOS 26+](https://img.shields.io/badge/macOS-26%2B-blue)
 ![Swift](https://img.shields.io/badge/Swift-SwiftUI-orange)
 
-![SF Icon Menu Screenshot](https://repository-images.githubusercontent.com/1128224065/ff9e5187-b6a8-4b62-8e81-e96a8b6e00ee)
+![Inline insert in Xcode: press ⇧⌘T, type, and the symbol is typed into your code](docs/inline-insert-demo.gif)
 
 ## Contents
 
@@ -44,6 +44,8 @@ The app was renamed in Beta 5, so macOS sees it as a new app. Your tour progress
 ## Features
 
 ### Browse and search
+
+![The symbol browser in the menu bar](https://repository-images.githubusercontent.com/1128224065/ff9e5187-b6a8-4b62-8e81-e96a8b6e00ee)
 
 - **The full, current catalog.** Over 8,000 symbols from the latest SF Symbols release, limited to the ones your version of macOS can actually render.
 - **Search that understands you.** Search by name, Apple's keywords, or plain words:
