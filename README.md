@@ -1,51 +1,101 @@
 # SF Icon Menu
 
-A lightweight macOS menu bar app that lets you quickly browse, search, and copy SF Symbols without opening the SF Symbols app every time you need an icon for your iOS, iPadOS, macOS, watchOS or visionOS project.
+**Find any SF Symbol in seconds, from the menu bar or right inside your code.**
 
-Built with SwiftUI, for macOS only.
+SF Icon Menu is a small, fast macOS app for browsing, searching and copying SF Symbols without opening Apple's SF Symbols app every time you need an icon. Press a shortcut, type a few letters, and copy the name. Or, in Xcode, VS Code or Cursor, type it straight into your code at the cursor.
+
+[![Latest release](https://img.shields.io/github/v/release/AbdallahKamash/TraySFIconMenu?include_prereleases&label=release)](https://github.com/AbdallahKamash/TraySFIconMenu/releases/latest)
+![macOS 26+](https://img.shields.io/badge/macOS-26%2B-blue)
+![Swift](https://img.shields.io/badge/Swift-SwiftUI-orange)
 
 ![SF Icon Menu Screenshot](https://repository-images.githubusercontent.com/1128224065/ff9e5187-b6a8-4b62-8e81-e96a8b6e00ee)
 
-## Download
+## Contents
 
-Grab the latest build from the [Releases page](https://github.com/AbdallahKamash/TraySFIconMenu/releases/latest), unzip it, and move `SF Icon Menu.app` to your Applications folder.
+- [Install](#install)
+- [Features](#features)
+- [Keyboard shortcuts](#keyboard-shortcuts)
+- [Settings](#settings)
+- [Building from source](#building-from-source)
+- [Data source](#data-source)
+- [Privacy](#privacy)
+- [Support](#support)
 
+## Install
+
+1. Download **SFIconMenu.app.zip** from the [latest release](https://github.com/AbdallahKamash/TraySFIconMenu/releases/latest) and unzip it.
+2. Move **SF Icon Menu.app** to your Applications folder.
+3. Open it. A short welcome tour shows you around.
+
+> [!NOTE]
 > **Beta builds aren't notarized yet.** The first time you open the app, macOS will block it. Right-click the app and choose **Open**, or go to **System Settings → Privacy & Security** and click **Open Anyway**. You only need to do this once.
+
+<details>
+<summary><b>Upgrading from SF Icons Tray Menu (Beta 4 or earlier)</b></summary>
+
+The app was renamed in Beta 5, so macOS sees it as a new app. Your tour progress, shortcut and recent symbols carry over automatically, but:
+
+- Delete the old **SFIconsTrayMenu.app** from Applications.
+- Allow **SF Icon Menu** again under **System Settings → Privacy & Security → Accessibility** if you use inline insert, and remove the old entry.
+- Turn **Launch at login** back on in Settings if you used it.
+
+</details>
 
 ## Features
 
-- **Lives in your menu bar.** Open it from any app with `⇧⌘T`, or record your own shortcut in Settings (with a one-click reset to the default).
-- **The full, current catalog.** Over 8,000 symbols from the latest SF Symbols release, automatically limited to the ones your version of macOS can actually render.
+### Browse and search
+
+- **The full, current catalog.** Over 8,000 symbols from the latest SF Symbols release, limited to the ones your version of macOS can actually render.
 - **Search that understands you.** Search by name, Apple's keywords, or plain words:
   - Numbers by value: `1`, `01`, `one`, `one circle` or `one.circle` all find `01.circle` and `1.circle`.
   - Characters and currencies: `+`, `!`, `%`, `$`, `€`, `dollar`, `euro` …
   - Old names: renamed symbols are found by their legacy names (e.g. `volume` → `speaker`).
-- **Inline insert while you code.** In a Swift file in Xcode, VS Code or Cursor, the shortcut opens a small Liquid Glass search right at your text cursor. Type to autocomplete (`Tab` completes, `Return` inserts) and the symbol is typed into your code, with quotes added when needed. `⌥Return` inserts `Image(systemName:)`. Choose the editors, file types, insert style, number of suggestions and more in **Settings → Inline Insert**. Requires Accessibility access, which the welcome tour helps you grant.
 - **Browse by category**, using the same categories as Apple's SF Symbols app, including Apple's own **What's New** list.
-- **Copy what you need.** Copy the symbol name, or the icon itself as a high-resolution image.
 - **Variants at a glance.** Right-click a symbol for its whole family: `.fill`, `.slash`, badges, and localized versions (Arabic, Hindi, right-to-left …).
 - **Availability info.** See which macOS and SF Symbols version introduced each symbol.
+
+### Copy what you need
+
+- Copy the **symbol name** with `Return`, `Space`, `⌘C` or a double-click.
+- Copy the **icon itself** as a high-resolution image from the right-click menu.
+
+### Insert while you code
+
+In Xcode, VS Code or Cursor, the shortcut opens a small Liquid Glass search right at your text cursor instead of the menu bar browser.
+
+- Type to search, with the top match completed in grey. `Tab` accepts it.
+- `Return` types the symbol into your code, adding quotes when needed.
+- `⌥Return` inserts `Image(systemName: "…")` instead.
+- Recently used symbols show up before you type.
+- Your clipboard is restored afterwards.
+
+Inline insert needs Accessibility access so it can find the cursor and type for you. The welcome tour walks you through granting it.
+
+### Use it your way
+
+- **Global shortcut.** `⇧⌘T` by default, or record your own in Settings.
+- **Hide it from the menu bar** if you only use it inside your editor. The shortcut keeps working, and opening the app again from Finder or Spotlight brings up Settings.
 - **Keyboard first.** Navigate everything without touching the mouse.
-- **Welcome tour** on first launch, and a short menu bar animation on later launches so you know where the app went (can be turned off in Settings).
 - **Launch at login**, optional.
 - **VoiceOver support** for the menu bar icon and the symbol grid.
 
 ## Keyboard Shortcuts
 
+**Symbol browser**
+
 | Key | Action |
 |-----|--------|
-| `⇧⌘T` | Show/hide the symbol browser from any app (change it in Settings → Keyboard Shortcut) |
+| `⇧⌘T` | Show/hide the browser from any app (change it in Settings) |
 | Any letter or number | Start typing to search |
-| `Tab` | Move focus between search, sidebar, and grid |
+| `Tab` | Move focus between search, sidebar and grid |
 | `↑` `↓` `←` `→` | Move around the grid |
-| `Return` or `Space` | Copy the selected symbol's name |
-| Double-click a symbol | Copy its name |
+| `Return`, `Enter` or `Space` | Copy the selected symbol's name |
+| `⌘C` or double-click | Copy the selected symbol's name |
 | `Esc` | Clear the search, then close the browser |
-| `⌘C` | Copy the selected symbol's name |
 | Right-click a symbol | Copy Name, Copy Icon, Variants, availability |
-| Right-click the menu bar icon | Settings, Guide, About, Quit |
+| Right-click or Control-click the menu bar icon | Settings, Guide, About, Quit |
 
-**Inline insert** (in a Swift file in Xcode, VS Code or Cursor, after pressing the shortcut):
+**Inline insert** (after pressing the shortcut in a supported editor)
 
 | Key | Action |
 |-----|--------|
@@ -56,6 +106,15 @@ Grab the latest build from the [Releases page](https://github.com/AbdallahKamash
 | `⌥Return` | Insert the alternative format, e.g. `Image(systemName: "star.fill")` |
 | `Esc` | Close without inserting |
 
+## Settings
+
+Open Settings from the menu bar icon's right-click menu, or by opening the app again while it's running.
+
+| Tab | Options |
+|-----|---------|
+| **General** | Launch at login · Show in menu bar · Launch animation · Keyboard shortcut |
+| **Inline Insert** | On/off · Accessibility status · Which editors (Xcode, VS Code, Cursor) · Swift files only or any file · What `Return` inserts (smart, name only, or `Image(systemName:)`) · Number of suggestions · Recent symbols · Clipboard restore |
+
 ## Requirements
 
 - **To run:** macOS 26.0 or later
@@ -63,19 +122,17 @@ Grab the latest build from the [Releases page](https://github.com/AbdallahKamash
 
 ## Building from Source
 
-1. Clone the repository
-   ```bash
-   git clone https://github.com/AbdallahKamash/TraySFIconMenu.git
-   cd TraySFIconMenu
-   ```
-2. Open the project in Xcode
-   ```bash
-   open SFIconMenu.xcodeproj
-   ```
-3. Build and run with `⌘R`. To run the unit tests, press `⌘U`, or from the terminal:
-   ```bash
-   xcodebuild -project SFIconMenu.xcodeproj -scheme SFIconMenu test
-   ```
+```bash
+git clone https://github.com/AbdallahKamash/TraySFIconMenu.git
+cd TraySFIconMenu
+open SFIconMenu.xcodeproj
+```
+
+Build and run with `⌘R`, and run the unit tests with `⌘U`. From the terminal:
+
+```bash
+xcodebuild -project SFIconMenu.xcodeproj -scheme SFIconMenu test
+```
 
 The only dependency, [LaunchAtLogin-Modern](https://github.com/sindresorhus/LaunchAtLogin-Modern), is fetched automatically by Swift Package Manager.
 
@@ -85,10 +142,17 @@ The only dependency, [LaunchAtLogin-Modern](https://github.com/sindresorhus/Laun
 |------|---------------|
 | `SFIconMenu/AppDelegate.swift` | Menu bar item, popover, windows, launch flow |
 | `SFIconMenu/SymbolBrowserView.swift` | The main symbol browser (sidebar, search, grid) |
+| `SFIconMenu/SymbolCell.swift` | A single symbol in the grid |
 | `SFIconMenu/SymbolCategory.swift` | Loads and caches the bundled SF Symbols metadata |
 | `SFIconMenu/SymbolSynonyms.swift` | Search: synonyms, number words, ranking |
+| `SFIconMenu/RecentSymbols.swift` | Recently used symbols |
+| `SFIconMenu/InlineInsert.swift` | The inline insert panel and how it types into the editor |
+| `SFIconMenu/InlineInsertPreferences.swift` | Every inline insert setting and its default |
+| `SFIconMenu/EditorAccessibility.swift` | Finding the editor, the open file and the text cursor |
 | `SFIconMenu/HotKeyManager.swift` | Global shortcut registration and storage |
 | `SFIconMenu/ShortcutRecorder.swift` | The shortcut recorder in Settings |
+| `SFIconMenu/KeyCode.swift` | Named virtual key codes |
+| `SFIconMenu/SettingsView.swift` | The Settings window |
 | `SFIconMenu/OnboardingView.swift` | First-launch welcome tour |
 | `SFIconMenu/LaunchOverlay.swift` | The menu bar launch animation |
 | `SFIconMenu/AboutView.swift` | The About window |
@@ -109,7 +173,11 @@ To update to a newer SF Symbols release, copy the files from `/Applications/SF S
 
 SF Icon Menu works completely offline. It doesn't collect, store, or send any data. The only time it touches the internet is when you click a link in the About window.
 
-Inline insert uses macOS Accessibility access only to find your text cursor, read the name of the open file, and type the chosen symbol. Because macOS doesn't allow this inside the App Sandbox, the app is not sandboxed.
+Inline insert uses Accessibility access only to find your text cursor, read the name of the open file, and type the chosen symbol. Because macOS doesn't allow this inside the App Sandbox, the app is not sandboxed.
+
+## Support
+
+Found a bug or have an idea? [Open an issue](https://github.com/AbdallahKamash/TraySFIconMenu/issues). If you find the app useful, please star the repository or share it with others.
 
 ## Acknowledgments
 
@@ -117,10 +185,6 @@ Inline insert uses macOS Accessibility access only to find your text cursor, rea
 - [Sindre Sorhus](https://github.com/sindresorhus) for LaunchAtLogin-Modern
 - The SwiftUI community for inspiration and best practices
 
-## Support
-
-If you find this app useful, please consider starring the repository, sharing it on Twitter (@arceus_kmsh), or contributing code or documentation. Found a bug or have an idea? [Open an issue](https://github.com/AbdallahKamash/TraySFIconMenu/issues).
-
 ---
 
-**Note:** SF Symbols are provided by Apple and are subject to Apple's license terms. SF Icon Menu is an independent project and is not affiliated with Apple.
+SF Symbols are provided by Apple and are subject to Apple's license terms. SF Icon Menu is an independent project and is not affiliated with Apple.
