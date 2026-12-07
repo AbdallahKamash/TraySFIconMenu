@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "15D620AD2F0A2BE90047F64D"
-               BuildableName = "SFIconsTrayMenu.app"
-               BlueprintName = "SFIconsTrayMenu"
-               ReferencedContainer = "container:SFIconsTrayMenu.xcodeproj">
+               BuildableName = "SF Icon Menu.app"
+               BlueprintName = "SFIconMenu"
+               ReferencedContainer = "container:SFIconMenu.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,9 +33,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "AB0C0DE00000000000000008"
-               BuildableName = "SFIconsTrayMenuTests.xctest"
-               BlueprintName = "SFIconsTrayMenuTests"
-               ReferencedContainer = "container:SFIconsTrayMenu.xcodeproj">
+               BuildableName = "SFIconMenuTests.xctest"
+               BlueprintName = "SFIconMenuTests"
+               ReferencedContainer = "container:SFIconMenu.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -55,9 +55,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "15D620AD2F0A2BE90047F64D"
-            BuildableName = "SFIconsTrayMenu.app"
-            BlueprintName = "SFIconsTrayMenu"
-            ReferencedContainer = "container:SFIconsTrayMenu.xcodeproj">
+            BuildableName = "SF Icon Menu.app"
+            BlueprintName = "SFIconMenu"
+            ReferencedContainer = "container:SFIconMenu.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -72,9 +72,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "15D620AD2F0A2BE90047F64D"
-            BuildableName = "SFIconsTrayMenu.app"
-            BlueprintName = "SFIconsTrayMenu"
-            ReferencedContainer = "container:SFIconsTrayMenu.xcodeproj">
+            BuildableName = "SF Icon Menu.app"
+            BlueprintName = "SFIconMenu"
+            ReferencedContainer = "container:SFIconMenu.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

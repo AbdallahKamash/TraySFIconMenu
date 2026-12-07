@@ -1,6 +1,6 @@
 //
 //  SymbolBrowserView.swift
-//  TraySFIconMenu
+//  SF Icon Menu
 //
 //  Created by Abdallah Kamash on 5/1/2026.
 //

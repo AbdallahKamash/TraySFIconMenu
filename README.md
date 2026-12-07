@@ -1,14 +1,14 @@
-# TraySFIconMenu
+# SF Icon Menu
 
 A lightweight macOS menu bar app that lets you quickly browse, search, and copy SF Symbols without opening the SF Symbols app every time you need an icon for your iOS, iPadOS, macOS, watchOS or visionOS project.
 
 Built with SwiftUI, for macOS only.
 
-![TraySFIconMenu Screenshot](https://repository-images.githubusercontent.com/1128224065/ff9e5187-b6a8-4b62-8e81-e96a8b6e00ee)
+![SF Icon Menu Screenshot](https://repository-images.githubusercontent.com/1128224065/ff9e5187-b6a8-4b62-8e81-e96a8b6e00ee)
 
 ## Download
 
-Grab the latest build from the [Releases page](https://github.com/AbdallahKamash/TraySFIconMenu/releases/latest), unzip it, and move `SFIconsTrayMenu.app` to your Applications folder.
+Grab the latest build from the [Releases page](https://github.com/AbdallahKamash/TraySFIconMenu/releases/latest), unzip it, and move `SF Icon Menu.app` to your Applications folder.
 
 > **Beta builds aren't notarized yet.** The first time you open the app, macOS will block it. Right-click the app and choose **Open**, or go to **System Settings → Privacy & Security** and click **Open Anyway**. You only need to do this once.
 
@@ -70,11 +70,11 @@ Grab the latest build from the [Releases page](https://github.com/AbdallahKamash
    ```
 2. Open the project in Xcode
    ```bash
-   open SFIconsTrayMenu.xcodeproj
+   open SFIconMenu.xcodeproj
    ```
 3. Build and run with `⌘R`. To run the unit tests, press `⌘U`, or from the terminal:
    ```bash
-   xcodebuild -project SFIconsTrayMenu.xcodeproj -scheme SFIconsTrayMenu test
+   xcodebuild -project SFIconMenu.xcodeproj -scheme SFIconMenu test
    ```
 
 The only dependency, [LaunchAtLogin-Modern](https://github.com/sindresorhus/LaunchAtLogin-Modern), is fetched automatically by Swift Package Manager.
@@ -83,31 +83,31 @@ The only dependency, [LaunchAtLogin-Modern](https://github.com/sindresorhus/Laun
 
 | Path | What's inside |
 |------|---------------|
-| `SFIconsTrayMenu/AppDelegate.swift` | Menu bar item, popover, windows, launch flow |
-| `SFIconsTrayMenu/SymbolBrowserView.swift` | The main symbol browser (sidebar, search, grid) |
-| `SFIconsTrayMenu/SymbolCategory.swift` | Loads and caches the bundled SF Symbols metadata |
-| `SFIconsTrayMenu/SymbolSynonyms.swift` | Search: synonyms, number words, ranking |
-| `SFIconsTrayMenu/HotKeyManager.swift` | Global shortcut registration and storage |
-| `SFIconsTrayMenu/ShortcutRecorder.swift` | The shortcut recorder in Settings |
-| `SFIconsTrayMenu/OnboardingView.swift` | First-launch welcome tour |
-| `SFIconsTrayMenu/LaunchOverlay.swift` | The menu bar launch animation |
-| `SFIconsTrayMenu/AboutView.swift` | The About window |
-| `SFIconsTrayMenuTests/` | Unit tests (Swift Testing) |
+| `SFIconMenu/AppDelegate.swift` | Menu bar item, popover, windows, launch flow |
+| `SFIconMenu/SymbolBrowserView.swift` | The main symbol browser (sidebar, search, grid) |
+| `SFIconMenu/SymbolCategory.swift` | Loads and caches the bundled SF Symbols metadata |
+| `SFIconMenu/SymbolSynonyms.swift` | Search: synonyms, number words, ranking |
+| `SFIconMenu/HotKeyManager.swift` | Global shortcut registration and storage |
+| `SFIconMenu/ShortcutRecorder.swift` | The shortcut recorder in Settings |
+| `SFIconMenu/OnboardingView.swift` | First-launch welcome tour |
+| `SFIconMenu/LaunchOverlay.swift` | The menu bar launch animation |
+| `SFIconMenu/AboutView.swift` | The About window |
+| `SFIconMenuTests/` | Unit tests (Swift Testing) |
 
 ## Data Source
 
-The symbol data comes from the metadata inside Apple's SF Symbols app, bundled with TraySFIconMenu:
+The symbol data comes from the metadata inside Apple's SF Symbols app, bundled with SF Icon Menu:
 
 - Symbol names and the release that introduced each one (`name_availability.plist`), used to hide symbols your macOS version can't render
 - Categories, including Apple's own "What's New" list (`categories.plist`, `symbol_categories.plist`)
 - Search keywords plus current and legacy (renamed) names (`symbol_search.plist`, `name_aliases.strings`, `legacy_aliases.strings`)
 - Symbol variant families such as `.fill`, `.slash` and localized versions (`base_symbols_map.json`)
 
-To update to a newer SF Symbols release, copy the files from `/Applications/SF Symbols.app/Contents/Resources/Metadata/` into `SFIconsTrayMenu/` and rebuild.
+To update to a newer SF Symbols release, copy the files from `/Applications/SF Symbols.app/Contents/Resources/Metadata/` into `SFIconMenu/` and rebuild.
 
 ## Privacy
 
-TraySFIconMenu works completely offline. It doesn't collect, store, or send any data. The only time it touches the internet is when you click a link in the About window.
+SF Icon Menu works completely offline. It doesn't collect, store, or send any data. The only time it touches the internet is when you click a link in the About window.
 
 Inline insert uses macOS Accessibility access only to find your text cursor, read the name of the open file, and type the chosen symbol. Because macOS doesn't allow this inside the App Sandbox, the app is not sandboxed.
 
@@ -123,4 +123,4 @@ If you find this app useful, please consider starring the repository, sharing it
 
 ---
 
-**Note:** SF Symbols are provided by Apple and are subject to Apple's license terms. TraySFIconMenu is an independent project and is not affiliated with Apple.
+**Note:** SF Symbols are provided by Apple and are subject to Apple's license terms. SF Icon Menu is an independent project and is not affiliated with Apple.

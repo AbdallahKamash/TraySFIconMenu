@@ -1,10 +1,10 @@
 //
 //  EditorAccessibility.swift
-//  TraySFIconMenu
+//  SF Icon Menu
 //
 //  Talks to Xcode / VS Code through the macOS Accessibility API: is a .swift file
 //  open, where is the text cursor, what's just before it, and typing text back in.
-//  All of this needs the user to allow TraySFIconMenu under
+//  All of this needs the user to allow SF Icon Menu under
 //  System Settings → Privacy & Security → Accessibility.
 //
 

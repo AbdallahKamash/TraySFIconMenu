@@ -1,6 +1,6 @@
 //
 //  RecentSymbols.swift
-//  TraySFIconMenu
+//  SF Icon Menu
 //
 //  Most-recently used symbols, newest first. Shared by the browser and inline insert.
 //

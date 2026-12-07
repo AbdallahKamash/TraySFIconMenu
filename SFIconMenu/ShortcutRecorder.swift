@@ -1,8 +1,8 @@
 //
 //  ShortcutRecorder.swift
-//  TraySFIconMenu
+//  SF Icon Menu
 //
-//  Settings control for changing the global "open TraySFIconMenu" shortcut.
+//  Settings control for changing the global "open SF Icon Menu" shortcut.
 //
 
 import AppKit

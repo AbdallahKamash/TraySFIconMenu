@@ -1,6 +1,6 @@
 //
 //  KeyCode.swift
-//  TraySFIconMenu
+//  SF Icon Menu
 //
 //  Names for the virtual key codes the app compares `NSEvent.keyCode` against,
 //  so the keyboard handling reads as keys rather than numbers.

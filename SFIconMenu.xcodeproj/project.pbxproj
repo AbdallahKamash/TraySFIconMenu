@@ -17,38 +17,38 @@
 			containerPortal = 15D620A62F0A2BE90047F64D /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 15D620AD2F0A2BE90047F64D;
-			remoteInfo = SFIconsTrayMenu;
+			remoteInfo = SFIconMenu;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		15D620AE2F0A2BE90047F64D /* SFIconsTrayMenu.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SFIconsTrayMenu.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		15D620AE2F0A2BE90047F64D /* SF Icon Menu.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SF Icon Menu.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		15E8E5612F70181900C73499 /* TrayIconAppLogo.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = TrayIconAppLogo.icon; sourceTree = "<group>"; };
-		AB0C0DE00000000000000003 /* SFIconsTrayMenuTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SFIconsTrayMenuTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB0C0DE00000000000000003 /* SFIconMenuTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SFIconMenuTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		15DF8F082F0BD05000E2F184 /* Exceptions for "SFIconsTrayMenu" folder in "SFIconsTrayMenu" target */ = {
+		15DF8F082F0BD05000E2F184 /* Exceptions for "SFIconMenu" folder in "SFIconMenu" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 15D620AD2F0A2BE90047F64D /* SFIconsTrayMenu */;
+			target = 15D620AD2F0A2BE90047F64D /* SFIconMenu */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		15D620B02F0A2BE90047F64D /* SFIconsTrayMenu */ = {
+		15D620B02F0A2BE90047F64D /* SFIconMenu */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				15DF8F082F0BD05000E2F184 /* Exceptions for "SFIconsTrayMenu" folder in "SFIconsTrayMenu" target */,
+				15DF8F082F0BD05000E2F184 /* Exceptions for "SFIconMenu" folder in "SFIconMenu" target */,
 			);
-			path = SFIconsTrayMenu;
+			path = SFIconMenu;
 			sourceTree = "<group>";
 		};
-		AB0C0DE00000000000000004 /* SFIconsTrayMenuTests */ = {
+		AB0C0DE00000000000000004 /* SFIconMenuTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SFIconsTrayMenuTests;
+			path = SFIconMenuTests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,8 +75,8 @@
 		15D620A52F0A2BE90047F64D = {
 			isa = PBXGroup;
 			children = (
-				15D620B02F0A2BE90047F64D /* SFIconsTrayMenu */,
-				AB0C0DE00000000000000004 /* SFIconsTrayMenuTests */,
+				15D620B02F0A2BE90047F64D /* SFIconMenu */,
+				AB0C0DE00000000000000004 /* SFIconMenuTests */,
 				15D620AF2F0A2BE90047F64D /* Products */,
 				15E8E55A2F70099D00C73499 /* Frameworks */,
 				15E8E5612F70181900C73499 /* TrayIconAppLogo.icon */,
@@ -86,8 +86,8 @@
 		15D620AF2F0A2BE90047F64D /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				15D620AE2F0A2BE90047F64D /* SFIconsTrayMenu.app */,
-				AB0C0DE00000000000000003 /* SFIconsTrayMenuTests.xctest */,
+				15D620AE2F0A2BE90047F64D /* SF Icon Menu.app */,
+				AB0C0DE00000000000000003 /* SFIconMenuTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -102,9 +102,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		15D620AD2F0A2BE90047F64D /* SFIconsTrayMenu */ = {
+		15D620AD2F0A2BE90047F64D /* SFIconMenu */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 15D620B92F0A2BEA0047F64D /* Build configuration list for PBXNativeTarget "SFIconsTrayMenu" */;
+			buildConfigurationList = 15D620B92F0A2BEA0047F64D /* Build configuration list for PBXNativeTarget "SFIconMenu" */;
 			buildPhases = (
 				15D620AA2F0A2BE90047F64D /* Sources */,
 				15D620AB2F0A2BE90047F64D /* Frameworks */,
@@ -115,19 +115,19 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				15D620B02F0A2BE90047F64D /* SFIconsTrayMenu */,
+				15D620B02F0A2BE90047F64D /* SFIconMenu */,
 			);
-			name = SFIconsTrayMenu;
+			name = SFIconMenu;
 			packageProductDependencies = (
 				15E8E55E2F700A3B00C73499 /* LaunchAtLogin */,
 			);
-			productName = TraySFIconMenu;
-			productReference = 15D620AE2F0A2BE90047F64D /* SFIconsTrayMenu.app */;
+			productName = SFIconMenu;
+			productReference = 15D620AE2F0A2BE90047F64D /* SF Icon Menu.app */;
 			productType = "com.apple.product-type.application";
 		};
-		AB0C0DE00000000000000008 /* SFIconsTrayMenuTests */ = {
+		AB0C0DE00000000000000008 /* SFIconMenuTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AB0C0DE0000000000000000B /* Build configuration list for PBXNativeTarget "SFIconsTrayMenuTests" */;
+			buildConfigurationList = AB0C0DE0000000000000000B /* Build configuration list for PBXNativeTarget "SFIconMenuTests" */;
 			buildPhases = (
 				AB0C0DE00000000000000006 /* Sources */,
 				AB0C0DE00000000000000005 /* Frameworks */,
@@ -139,13 +139,13 @@
 				AB0C0DE00000000000000002 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				AB0C0DE00000000000000004 /* SFIconsTrayMenuTests */,
+				AB0C0DE00000000000000004 /* SFIconMenuTests */,
 			);
-			name = SFIconsTrayMenuTests;
+			name = SFIconMenuTests;
 			packageProductDependencies = (
 			);
-			productName = SFIconsTrayMenuTests;
-			productReference = AB0C0DE00000000000000003 /* SFIconsTrayMenuTests.xctest */;
+			productName = SFIconMenuTests;
+			productReference = AB0C0DE00000000000000003 /* SFIconMenuTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
@@ -167,7 +167,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 15D620A92F0A2BE90047F64D /* Build configuration list for PBXProject "SFIconsTrayMenu" */;
+			buildConfigurationList = 15D620A92F0A2BE90047F64D /* Build configuration list for PBXProject "SFIconMenu" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -184,8 +184,8 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				15D620AD2F0A2BE90047F64D /* SFIconsTrayMenu */,
-				AB0C0DE00000000000000008 /* SFIconsTrayMenuTests */,
+				15D620AD2F0A2BE90047F64D /* SFIconMenu */,
+				AB0C0DE00000000000000008 /* SFIconMenuTests */,
 			);
 		};
 /* End PBXProject section */
@@ -228,7 +228,7 @@
 /* Begin PBXTargetDependency section */
 		AB0C0DE00000000000000002 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 15D620AD2F0A2BE90047F64D /* SFIconsTrayMenu */;
+			target = 15D620AD2F0A2BE90047F64D /* SFIconMenu */;
 			targetProxy = AB0C0DE00000000000000001 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -364,7 +364,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = TrayIconAppLogo;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
-				CODE_SIGN_ENTITLEMENTS = SFIconsTrayMenu/SFIconsTrayMenu.entitlements;
+				CODE_SIGN_ENTITLEMENTS = SFIconMenu/SFIconMenu.entitlements;
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
@@ -375,8 +375,9 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = SFIconsTrayMenu/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = TraySFIconMenu;
+				INFOPLIST_FILE = SFIconMenu/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "SF Icon Menu";
+				INFOPLIST_KEY_CFBundleName = "SF Icon Menu";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Abdallah Kamash";
@@ -386,8 +387,9 @@
 				);
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.kamash.SFIconsTrayMenu;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.kamash.SFIconMenu;
+				PRODUCT_MODULE_NAME = SFIconMenu;
+				PRODUCT_NAME = "SF Icon Menu";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -404,7 +406,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = TrayIconAppLogo;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
-				CODE_SIGN_ENTITLEMENTS = SFIconsTrayMenu/SFIconsTrayMenu.entitlements;
+				CODE_SIGN_ENTITLEMENTS = SFIconMenu/SFIconMenu.entitlements;
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
@@ -415,8 +417,9 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = SFIconsTrayMenu/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = TraySFIconMenu;
+				INFOPLIST_FILE = SFIconMenu/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "SF Icon Menu";
+				INFOPLIST_KEY_CFBundleName = "SF Icon Menu";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Abdallah Kamash";
@@ -426,8 +429,9 @@
 				);
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.kamash.SFIconsTrayMenu;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.kamash.SFIconMenu;
+				PRODUCT_MODULE_NAME = SFIconMenu;
+				PRODUCT_NAME = "SF Icon Menu";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -449,14 +453,14 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.kamash.SFIconsTrayMenuTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kamash.SFIconMenuTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SFIconsTrayMenu.app/Contents/MacOS/SFIconsTrayMenu";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SF Icon Menu.app/Contents/MacOS/SF Icon Menu";
 			};
 			name = Debug;
 		};
@@ -471,21 +475,21 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.kamash.SFIconsTrayMenuTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kamash.SFIconMenuTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SFIconsTrayMenu.app/Contents/MacOS/SFIconsTrayMenu";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SF Icon Menu.app/Contents/MacOS/SF Icon Menu";
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		15D620A92F0A2BE90047F64D /* Build configuration list for PBXProject "SFIconsTrayMenu" */ = {
+		15D620A92F0A2BE90047F64D /* Build configuration list for PBXProject "SFIconMenu" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				15D620B72F0A2BEA0047F64D /* Debug */,
@@ -494,7 +498,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		15D620B92F0A2BEA0047F64D /* Build configuration list for PBXNativeTarget "SFIconsTrayMenu" */ = {
+		15D620B92F0A2BEA0047F64D /* Build configuration list for PBXNativeTarget "SFIconMenu" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				15D620BA2F0A2BEA0047F64D /* Debug */,
@@ -503,7 +507,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AB0C0DE0000000000000000B /* Build configuration list for PBXNativeTarget "SFIconsTrayMenuTests" */ = {
+		AB0C0DE0000000000000000B /* Build configuration list for PBXNativeTarget "SFIconMenuTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AB0C0DE00000000000000009 /* Debug */,

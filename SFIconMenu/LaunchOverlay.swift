@@ -1,6 +1,6 @@
 //
 //  LaunchOverlay.swift
-//  TraySFIconMenu
+//  SF Icon Menu
 //
 //  A brief, click-through animation shown on launch: the app glyph pops up in the
 //  middle of the screen, flies into the menu bar, and ripples on the tray icon
@@ -124,7 +124,7 @@ private struct LaunchOverlayView: View {
                 .font(.system(size: 12, weight: .bold))
                 .foregroundStyle(Color.accentColor)
             VStack(alignment: .leading, spacing: 1) {
-                Text("TraySFIconMenu is running")
+                Text("SF Icon Menu is running")
                     .font(.system(size: 12, weight: .semibold))
                 Text("Click the icon or press \(HotKeyManager.shared.current.displayString)")
                     .font(.system(size: 11))

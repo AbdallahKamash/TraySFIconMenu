@@ -1,6 +1,6 @@
 //
 //  SymbolSynonyms.swift
-//  TraySFIconMenu
+//  SF Icon Menu
 //
 //  Extra search terms derived from a symbol's name, so it can be found by
 //  whatever "points at" it: "zero" finds "0.circle", "+" finds "plus.app",

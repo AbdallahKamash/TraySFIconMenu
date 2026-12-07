@@ -1,6 +1,6 @@
 //
 //  InlineInsert.swift
-//  TraySFIconMenu
+//  SF Icon Menu
 //
 //  A small one-line symbol autocomplete that opens at the text cursor in Xcode or
 //  VS Code (in a .swift file) and types the chosen symbol straight into the code.

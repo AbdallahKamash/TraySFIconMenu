@@ -1,6 +1,6 @@
 //
 //  OnboardingView.swift
-//  TraySFIconMenu
+//  SF Icon Menu
 //
 //  A short welcome tour shown on first launch (and from the "Guide" menu item).
 //
@@ -63,7 +63,7 @@ struct OnboardingView: View {
         VStack(spacing: 18) {
             AppGlyph(size: 96)
                 .padding(.top, 36)
-            Text("Welcome to TraySFIconMenu")
+            Text("Welcome to SF Icon Menu")
                 .font(.system(size: 22, weight: .bold))
             Text("Every SF Symbol, one click away.\nBrowse, search and copy without opening the SF Symbols app.")
                 .font(.system(size: 13))
@@ -179,7 +179,7 @@ struct OnboardingView: View {
                 .padding(.top, 44)
             Text("You're all set")
                 .font(.system(size: 22, weight: .bold))
-            Text("One last thing: should TraySFIconMenu start when you log in?")
+            Text("One last thing: should SF Icon Menu start when you log in?")
                 .font(.system(size: 13))
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)

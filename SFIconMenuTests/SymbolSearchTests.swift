@@ -1,11 +1,11 @@
 //
 //  SymbolSearchTests.swift
-//  SFIconsTrayMenuTests
+//  SF Icon Menu Tests
 //
 
 import AppKit
 import Testing
-@testable import SFIconsTrayMenu
+@testable import SFIconMenu
 
 // MARK: - Synonyms
 
@@ -184,7 +184,7 @@ import Testing
     }
 
     @Test func readsVSCodeTitle() {
-        #expect(EditorContext.swiftFileName(document: nil, title: "● AppDelegate.swift — TraySFIconMenu") == "AppDelegate.swift")
+        #expect(EditorContext.swiftFileName(document: nil, title: "● AppDelegate.swift — SF Icon Menu") == "AppDelegate.swift")
         #expect(EditorContext.swiftFileName(document: nil, title: "Package.swift - App - Visual Studio Code") == "Package.swift")
     }
 

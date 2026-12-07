@@ -1,6 +1,6 @@
 //
 //  AboutView.swift
-//  TraySFIconMenu
+//  SF Icon Menu
 //
 //  Custom About window: what the app is, who made it, and where to find it.
 //
@@ -8,7 +8,7 @@
 import SwiftUI
 
 enum AppInfo {
-    static let name = "TraySFIconMenu"
+    static let name = "SF Icon Menu"
     static let developer = "Abdallah Kamash"
     static let githubUser = "AbdallahKamash"
     static let githubProfile = URL(string: "https://github.com/AbdallahKamash")!
@@ -47,7 +47,7 @@ struct AboutView: View {
 
             Spacer(minLength: 0)
 
-            Text("SF Symbols are provided by Apple and subject to Apple's license terms.\nTraySFIconMenu is an independent project and is not affiliated with Apple.")
+            Text("SF Symbols are provided by Apple and subject to Apple's license terms.\nSF Icon Menu is an independent project and is not affiliated with Apple.")
                 .font(.system(size: 10))
                 .foregroundStyle(.tertiary)
                 .multilineTextAlignment(.center)

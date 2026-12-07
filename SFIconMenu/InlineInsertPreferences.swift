@@ -1,6 +1,6 @@
 //
 //  InlineInsertPreferences.swift
-//  TraySFIconMenu
+//  SF Icon Menu
 //
 //  Every user setting for inline insert, in one place: when it opens (which editors,
 //  which files) and how it behaves (what Return inserts, how many suggestions,

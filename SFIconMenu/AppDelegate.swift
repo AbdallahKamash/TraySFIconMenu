@@ -1,6 +1,6 @@
 //
 //  AppDelegate.swift
-//  TraySFIconMenu
+//  SF Icon Menu
 //
 //  Created by Abdallah Kamash on 5/1/2026.
 //
@@ -28,7 +28,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         if ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil { return }
 
         // Must run before anything reads settings (the shortcut, first-run flag, recents).
-        Self.importSettingsFromSandboxContainer()
+        Self.importSettingsFromOlderBuilds()
 
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
 
@@ -65,20 +65,26 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         }
     }
 
-    /// Earlier builds ran in the App Sandbox, which kept settings in a private container.
-    /// The sandbox is now off (it blocks the Accessibility access inline insert needs), so
-    /// copy those settings over once; otherwise the tour, shortcut and recents would reset.
-    private static func importSettingsFromSandboxContainer() {
+    /// Earlier builds shipped as "SFIconsTrayMenu" under an older bundle ID, and the first of
+    /// them ran in the App Sandbox, which kept settings in a private container. Copy those
+    /// settings over once; otherwise the tour, shortcut and recents would reset.
+    private static func importSettingsFromOlderBuilds() {
         let defaults = UserDefaults.standard
         let doneKey = "importedSandboxSettings"
-        guard !defaults.bool(forKey: doneKey), let bundleID = Bundle.main.bundleIdentifier else { return }
+        guard !defaults.bool(forKey: doneKey) else { return }
         defaults.set(true, forKey: doneKey)
-        // Only on a fresh, unsandboxed profile; never overwrite settings made since.
+        // Only on a fresh profile; never overwrite settings made since.
         guard defaults.object(forKey: "hasRunBefore") == nil else { return }
 
-        let url = FileManager.default.homeDirectoryForCurrentUser
-            .appendingPathComponent("Library/Containers/\(bundleID)/Data/Library/Preferences/\(bundleID).plist")
-        guard let old = NSDictionary(contentsOf: url) as? [String: Any] else { return }
+        let oldBundleID = "com.kamash.SFIconsTrayMenu"
+        let library = FileManager.default.homeDirectoryForCurrentUser.appendingPathComponent("Library")
+        // Newest first: the unsandboxed builds, then the sandbox container.
+        let candidates = [
+            library.appendingPathComponent("Preferences/\(oldBundleID).plist"),
+            library.appendingPathComponent("Containers/\(oldBundleID)/Data/Library/Preferences/\(oldBundleID).plist"),
+        ]
+        guard let old = candidates.lazy.compactMap({ NSDictionary(contentsOf: $0) as? [String: Any] }).first
+        else { return }
         for (key, value) in old where !key.hasPrefix("NS") && !key.hasPrefix("Apple") && !key.hasPrefix("com.apple") {
             defaults.set(value, forKey: key)
         }
