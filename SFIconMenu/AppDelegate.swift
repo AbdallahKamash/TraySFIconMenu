@@ -9,7 +9,12 @@ import Cocoa
 import SwiftUI
 import LaunchAtLogin
 
-final class AppDelegate: NSObject, NSApplicationDelegate {
+final class AppDelegate: NSObject, NSApplicationDelegate, NSPopoverDelegate {
+
+    /// UserDefaults key: whether the icon stays in the menu bar. When off, the app lives
+    /// behind its shortcut (inline insert in an editor); the icon only appears while the
+    /// browser is open, and opening the app again from Finder or Spotlight shows Settings.
+    static let showInMenuBarKey = "showInMenuBar"
 
     private var statusItem: NSStatusItem!
     private let popover: NSPopover = {
@@ -23,6 +28,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         InlineInsertPreferences.registerDefaults()
+        UserDefaults.standard.register(defaults: [Self.showInMenuBarKey: true])
 
         // When hosting unit tests, stay out of the way: no menu bar item, hotkey or windows.
         if ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil { return }
@@ -43,6 +49,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         popover.contentViewController = NSHostingController(rootView: SymbolBrowserView { [weak self] in
             self?.popover.performClose(nil)
         })
+        popover.delegate = self
+
+        updateStatusItemVisibility()
+        // Follow the Settings toggle as soon as it changes.
+        NotificationCenter.default.addObserver(
+            self, selector: #selector(defaultsDidChange),
+            name: UserDefaults.didChangeNotification, object: nil)
 
         HotKeyManager.shared.onHotKey = { [weak self] in
             self?.handleHotKey()
@@ -58,11 +71,38 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         if !UserDefaults.standard.bool(forKey: hasRunBeforeKey) {
             UserDefaults.standard.set(true, forKey: hasRunBeforeKey)
             DispatchQueue.main.async { self.openGuide() }
-        } else if UserDefaults.standard.object(forKey: "showLaunchAnimation") as? Bool ?? true {
+        } else if Self.showsInMenuBar,
+                  UserDefaults.standard.object(forKey: "showLaunchAnimation") as? Bool ?? true {
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) {
                 LaunchOverlay.show(for: self.statusItem)
             }
         }
+    }
+
+    // MARK: - Menu bar visibility
+
+    static var showsInMenuBar: Bool { UserDefaults.standard.bool(forKey: showInMenuBarKey) }
+
+    /// The icon shows when the setting is on, or for as long as the browser is open from it.
+    private func updateStatusItemVisibility() {
+        guard let statusItem else { return }
+        let visible = Self.showsInMenuBar || popover.isShown
+        if statusItem.isVisible != visible { statusItem.isVisible = visible }
+    }
+
+    @objc private func defaultsDidChange() {
+        DispatchQueue.main.async { self.updateStatusItemVisibility() }
+    }
+
+    func popoverDidClose(_ notification: Notification) {
+        updateStatusItemVisibility()
+    }
+
+    /// Opening the app again (Finder, Spotlight, Launchpad) while it runs. With the icon
+    /// hidden this is the way back to Settings, so always answer it with the Settings window.
+    func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
+        if statusItem != nil { openSettings() }
+        return false
     }
 
     /// Earlier builds shipped as "SFIconsTrayMenu" under an older bundle ID, and the first of
@@ -146,15 +186,26 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     }
 
     private func togglePopover() {
-        guard let button = statusItem.button else { return }
         if popover.isShown {
             popover.performClose(nil)
-        } else {
-            if !NSApp.isActive {
-                NSApp.activate(ignoringOtherApps: true)
-            }
-            popover.show(relativeTo: button.bounds, of: button, preferredEdge: .minY)
+            return
         }
+        if !NSApp.isActive {
+            NSApp.activate(ignoringOtherApps: true)
+        }
+        if statusItem.isVisible {
+            showPopover()
+        } else {
+            // Hidden from the menu bar: bring the icon back just while the browser is open
+            // (popoverDidClose hides it again), and let it be laid out before anchoring to it.
+            statusItem.isVisible = true
+            DispatchQueue.main.async { self.showPopover() }
+        }
+    }
+
+    private func showPopover() {
+        guard let button = statusItem.button, !popover.isShown else { return }
+        popover.show(relativeTo: button.bounds, of: button, preferredEdge: .minY)
     }
 
     private func showRightClickMenu() {
@@ -187,6 +238,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
                 guard let self else { return }
                 self.guideWindow?.close()
                 // End the tour by pointing at where the app lives.
+                guard Self.showsInMenuBar else { return }
                 DispatchQueue.main.asyncAfter(deadline: .now() + 0.25) {
                     LaunchOverlay.show(for: self.statusItem)
                 }

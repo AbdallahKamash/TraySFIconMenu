@@ -24,6 +24,7 @@ struct SettingsView: View {
 
     @State private var isEnabled = LaunchAtLogin.isEnabled
     @AppStorage("showLaunchAnimation") private var showLaunchAnimation = true
+    @AppStorage(AppDelegate.showInMenuBarKey) private var showInMenuBar = true
 
     // Inline insert
     @AppStorage(Prefs.Key.enabled) private var inlineEnabled = true
@@ -72,7 +73,12 @@ struct SettingsView: View {
                 .onChange(of: isEnabled) { _, newValue in
                     LaunchAtLogin.isEnabled = newValue
                 }
+            Toggle("Show in menu bar", isOn: $showInMenuBar)
+            if !showInMenuBar {
+                caption("The shortcut still works: in your editor it inserts at the cursor, anywhere else the browser opens from the menu bar until you close it. To get back here, open \(AppInfo.name) again from Finder or Spotlight.")
+            }
             Toggle("Show menu bar animation on launch", isOn: $showLaunchAnimation)
+                .disabled(!showInMenuBar)
 
             spacer
             LabeledContent("Keyboard shortcut") {
