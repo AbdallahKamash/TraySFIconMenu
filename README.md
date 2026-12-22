@@ -181,6 +181,14 @@ Inline insert uses Accessibility access only to find your text cursor, read the 
 
 Found a bug or have an idea? [Open an issue](https://github.com/AbdallahKamash/TraySFIconMenu/issues). If you find the app useful, please star the repository or share it with others.
 
+## License
+
+Copyright © 2026 Abdallah Kamash. **All rights reserved.**
+
+This code is not open source. You may not use, copy, modify or distribute any
+part of it without written permission from me. You are welcome to
+download and use the published releases. See [LICENSE](LICENSE).
+
 ## Acknowledgments
 
 - Apple for the incredible SF Symbols library
