@@ -10,11 +10,11 @@ import SwiftUI
 enum AppInfo {
     static let name = "SF Icon Menu"
     static let developer = "Abdallah Kamash"
-    static let githubUser = "AbdallahKamash"
-    static let githubProfile = URL(string: "https://github.com/AbdallahKamash")!
-    static let repository = URL(string: "https://github.com/AbdallahKamash/TraySFIconMenu")!
-    static let issues = URL(string: "https://github.com/AbdallahKamash/TraySFIconMenu/issues")!
-    static let releases = URL(string: "https://github.com/AbdallahKamash/TraySFIconMenu/releases")!
+    static let githubUser = "kmshiii"
+    static let githubProfile = URL(string: "https://github.com/kmshiii")!
+    static let repository = URL(string: "https://github.com/kmshiii/TraySFIconMenu")!
+    static let issues = URL(string: "https://github.com/kmshiii/TraySFIconMenu/issues")!
+    static let releases = URL(string: "https://github.com/kmshiii/TraySFIconMenu/releases")!
 
     static var version: String {
         let info = Bundle.main.infoDictionary

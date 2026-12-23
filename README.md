@@ -4,7 +4,7 @@
 
 SF Icon Menu is a small, fast macOS app for browsing, searching and copying SF Symbols without opening Apple's SF Symbols app every time you need an icon. Press a shortcut, type a few letters, and copy the name. Or, in Xcode, VS Code or Cursor, type it straight into your code at the cursor.
 
-[![Latest release](https://img.shields.io/github/v/release/AbdallahKamash/TraySFIconMenu?include_prereleases&label=release)](https://github.com/AbdallahKamash/TraySFIconMenu/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/kmshiii/TraySFIconMenu?include_prereleases&label=release)](https://github.com/kmshiii/TraySFIconMenu/releases/latest)
 ![macOS 26+](https://img.shields.io/badge/macOS-26%2B-blue)
 ![Swift](https://img.shields.io/badge/Swift-SwiftUI-orange)
 
@@ -23,7 +23,7 @@ SF Icon Menu is a small, fast macOS app for browsing, searching and copying SF S
 
 ## Install
 
-1. Download **SFIconMenu.app.zip** from the [latest release](https://github.com/AbdallahKamash/TraySFIconMenu/releases/latest) and unzip it.
+1. Download **SFIconMenu.app.zip** from the [latest release](https://github.com/kmshiii/TraySFIconMenu/releases/latest) and unzip it.
 2. Move **SF Icon Menu.app** to your Applications folder.
 3. Open it. A short welcome tour shows you around.
 
@@ -125,7 +125,7 @@ Open Settings from the menu bar icon's right-click menu, or by opening the app a
 ## Building from Source
 
 ```bash
-git clone https://github.com/AbdallahKamash/TraySFIconMenu.git
+git clone https://github.com/kmshiii/TraySFIconMenu.git
 cd TraySFIconMenu
 open SFIconMenu.xcodeproj
 ```
@@ -179,7 +179,7 @@ Inline insert uses Accessibility access only to find your text cursor, read the 
 
 ## Support
 
-Found a bug or have an idea? [Open an issue](https://github.com/AbdallahKamash/TraySFIconMenu/issues). If you find the app useful, please star the repository or share it with others.
+Found a bug or have an idea? [Open an issue](https://github.com/kmshiii/TraySFIconMenu/issues). If you find the app useful, please star the repository or share it with others.
 
 ## License
 
