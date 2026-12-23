@@ -95,6 +95,19 @@ import Testing
     }
 }
 
+// MARK: - Release labels
+
+@Suite struct SymbolReleaseTests {
+    @Test(arguments: [
+        ("2019", "1"), ("2024.3", "6.3"), ("2025", "7"), ("2025.1", "7.1"),
+        // Apple jumped from SF Symbols 7 to 27, matching its OS versions.
+        ("2026", "27"), ("2026.1", "27.1"), ("2026.2", "27.2"), ("2026.3", "27.3"),
+    ])
+    func followsApplesVersionNumbers(release: String, version: String) {
+        #expect(SymbolRelease(release).sfSymbolsVersion == version)
+    }
+}
+
 // MARK: - Bundled data (loads the real metadata from the host app)
 
 @Suite struct SymbolDataTests {

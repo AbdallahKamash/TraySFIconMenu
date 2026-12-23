@@ -28,9 +28,10 @@ nonisolated struct SymbolRelease: Comparable, Hashable, Sendable {
         sub = parts.count > 1 ? Int(parts[1]) ?? 0 : 0
     }
 
-    /// SF Symbols 1 shipped in 2019.
+    /// SF Symbols 1 shipped in 2019, then one version a year up to 7 in 2025.
+    /// From 2026 Apple numbers it like its OS releases, starting at 27.
     var sfSymbolsVersion: String {
-        let major = year - 2018
+        let major = year >= 2026 ? year - 1999 : year - 2018
         return sub > 0 ? "\(major).\(sub)" : "\(major)"
     }
 
