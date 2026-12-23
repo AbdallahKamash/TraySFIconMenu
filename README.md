@@ -47,7 +47,7 @@ The app was renamed in Beta 5, so macOS sees it as a new app. Your tour progress
 
 ![The symbol browser in the menu bar](https://repository-images.githubusercontent.com/1128224065/ff9e5187-b6a8-4b62-8e81-e96a8b6e00ee)
 
-- **The full, current catalog.** Over 8,000 symbols from the latest SF Symbols release, limited to the ones your version of macOS can actually render.
+- **The full, current catalog.** Every symbol in SF Symbols 27.3, limited to the ones your version of macOS can actually render: over 8,200 on macOS 27.3, and over 7,700 on macOS 26.0. Localized versions are extra.
 - **Search that understands you.** Search by name, Apple's keywords, or plain words:
   - Numbers by value: `1`, `01`, `one`, `one circle` or `one.circle` all find `01.circle` and `1.circle`.
   - Characters and currencies: `+`, `!`, `%`, `$`, `€`, `dollar`, `euro` …
@@ -169,7 +169,7 @@ The symbol data comes from the metadata inside Apple's SF Symbols app, bundled w
 - Search keywords plus current and legacy (renamed) names (`symbol_search.plist`, `name_aliases.strings`, `legacy_aliases.strings`)
 - Symbol variant families such as `.fill`, `.slash` and localized versions (`base_symbols_map.json`)
 
-To update to a newer SF Symbols release, copy the files from `/Applications/SF Symbols.app/Contents/Resources/Metadata/` into `SFIconMenu/` and rebuild.
+To update to a newer SF Symbols release, copy the files listed above from `/Applications/SF Symbols.app/Contents/Resources/Metadata/` into `SFIconMenu/` and rebuild.
 
 ## Privacy
 

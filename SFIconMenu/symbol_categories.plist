@@ -4648,10 +4648,12 @@
 	<key>airplane.ticket.perforated</key>
 	<array>
 		<string>transportation</string>
+		<string>whatsnew</string>
 	</array>
 	<key>airplane.ticket.perforated.fill</key>
 	<array>
 		<string>transportation</string>
+		<string>whatsnew</string>
 	</array>
 	<key>airplane.up.forward</key>
 	<array>
@@ -5119,6 +5121,12 @@
 	<array>
 		<string>objectsandtools</string>
 	</array>
+	<key>anchored.barbell</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
+	</array>
 	<key>angle</key>
 	<array>
 		<string>math</string>
@@ -5498,6 +5506,26 @@
 	<key>applewatch.watchface</key>
 	<array>
 		<string>devices</string>
+	</array>
+	<key>apps.homeview</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>apps.homeview.badge.paintbrush</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>apps.homeview.wall.mounted</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>apps.homeview.wall.mounted.badge.paintbrush</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
 	</array>
 	<key>apps.ipad</key>
 	<array>
@@ -6654,6 +6682,16 @@
 		<string>arrows</string>
 		<string>time</string>
 	</array>
+	<key>arrow.trianglehead.down.backward.viewfinder</key>
+	<array>
+		<string>arrows</string>
+		<string>whatsnew</string>
+	</array>
+	<key>arrow.trianglehead.down.forward.viewfinder</key>
+	<array>
+		<string>arrows</string>
+		<string>whatsnew</string>
+	</array>
 	<key>arrow.trianglehead.down.left.viewfinder</key>
 	<array>
 		<string>arrows</string>
@@ -6754,6 +6792,16 @@
 	<array>
 		<string>cameraandphotos</string>
 		<string>editing</string>
+	</array>
+	<key>arrow.trianglehead.up.backward.viewfinder</key>
+	<array>
+		<string>arrows</string>
+		<string>whatsnew</string>
+	</array>
+	<key>arrow.trianglehead.up.forward.viewfinder</key>
+	<array>
+		<string>arrows</string>
+		<string>whatsnew</string>
 	</array>
 	<key>arrow.trianglehead.up.left.viewfinder</key>
 	<array>
@@ -8669,6 +8717,12 @@
 	<array>
 		<string>commerce</string>
 	</array>
+	<key>barbell</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
+	</array>
 	<key>barometer</key>
 	<array>
 		<string>objectsandtools</string>
@@ -8850,6 +8904,12 @@
 	<key>beach.umbrella.fill</key>
 	<array>
 		<string>objectsandtools</string>
+	</array>
+	<key>beats.360</key>
+	<array>
+		<string>devices</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
 	</array>
 	<key>beats.earphones</key>
 	<array>
@@ -10247,6 +10307,12 @@
 	<key>cable.connector.video</key>
 	<array>
 		<string>devices</string>
+	</array>
+	<key>cable.pulley.machine</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
 	</array>
 	<key>cablecar</key>
 	<array>
@@ -15046,6 +15112,12 @@
 		<string>home</string>
 		<string>objectsandtools</string>
 	</array>
+	<key>core.chair</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
+	</array>
 	<key>cpu</key>
 	<array>
 		<string>objectsandtools</string>
@@ -15339,6 +15411,12 @@
 	<array>
 		<string>objectsandtools</string>
 	</array>
+	<key>curl.bar</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
+	</array>
 	<key>curlybraces.square.fill</key>
 	<array>
 		<string>multicolor</string>
@@ -15524,6 +15602,11 @@
 	<key>desktopcomputer.and.arrow.down</key>
 	<array>
 		<string>devices</string>
+	</array>
+	<key>desktopcomputer.and.homeview</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
 	</array>
 	<key>desktopcomputer.and.macbook</key>
 	<array>
@@ -16444,6 +16527,18 @@
 		<string>fitness</string>
 		<string>objectsandtools</string>
 	</array>
+	<key>dumbbell.adjustable</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
+	</array>
+	<key>dumbbell.adjustable.fill</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
+	</array>
 	<key>dumbbell.fill</key>
 	<array>
 		<string>fitness</string>
@@ -16481,6 +16576,22 @@
 		<string>health</string>
 		<string>human</string>
 		<string>multicolor</string>
+	</array>
+	<key>ear.badge.heart</key>
+	<array>
+		<string>accessibility</string>
+		<string>health</string>
+		<string>human</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>ear.badge.heart.fill</key>
+	<array>
+		<string>accessibility</string>
+		<string>health</string>
+		<string>human</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
 	</array>
 	<key>ear.badge.waveform</key>
 	<array>
@@ -16706,6 +16817,16 @@
 	<key>ellipsis.viewfinder</key>
 	<array>
 		<string>variable</string>
+	</array>
+	<key>emoji.face.grinning</key>
+	<array>
+		<string>human</string>
+		<string>whatsnew</string>
+	</array>
+	<key>emoji.face.grinning.inverse</key>
+	<array>
+		<string>human</string>
+		<string>whatsnew</string>
 	</array>
 	<key>engine.combustion</key>
 	<array>
@@ -17451,6 +17572,17 @@
 		<string>multicolor</string>
 		<string>privacyandsecurity</string>
 	</array>
+	<key>exclamationmark.video</key>
+	<array>
+		<string>communication</string>
+		<string>whatsnew</string>
+	</array>
+	<key>exclamationmark.video.fill</key>
+	<array>
+		<string>communication</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
 	<key>exclamationmark.viewfinder</key>
 	<array>
 		<string>whatsnew</string>
@@ -17464,6 +17596,12 @@
 	<array>
 		<string>automotive</string>
 		<string>multicolor</string>
+	</array>
+	<key>extension.bench</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
 	</array>
 	<key>externaldrive</key>
 	<array>
@@ -22175,14 +22313,17 @@
 	<key>hifispeaker.and.appletv</key>
 	<array>
 		<string>devices</string>
+		<string>multicolor</string>
 	</array>
 	<key>hifispeaker.and.appletv.fill</key>
 	<array>
 		<string>devices</string>
+		<string>multicolor</string>
 	</array>
 	<key>hifispeaker.and.appletv.fill.rtl</key>
 	<array>
 		<string>devices</string>
+		<string>multicolor</string>
 	</array>
 	<key>hifispeaker.and.appletv.rtl</key>
 	<array>
@@ -22429,6 +22570,12 @@
 	<array>
 		<string>devices</string>
 	</array>
+	<key>homepod.2.and.homepod.mini.2.and.appletv.fill</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
 	<key>homepod.2.badge.checkmark</key>
 	<array>
 		<string>devices</string>
@@ -22496,10 +22643,12 @@
 	<key>homepod.and.appletv.fill</key>
 	<array>
 		<string>devices</string>
+		<string>multicolor</string>
 	</array>
 	<key>homepod.and.appletv.fill.rtl</key>
 	<array>
 		<string>devices</string>
+		<string>multicolor</string>
 	</array>
 	<key>homepod.and.appletv.rtl</key>
 	<array>
@@ -22708,10 +22857,12 @@
 	<key>homepod.mini.and.appletv.fill</key>
 	<array>
 		<string>devices</string>
+		<string>multicolor</string>
 	</array>
 	<key>homepod.mini.and.appletv.fill.rtl</key>
 	<array>
 		<string>devices</string>
+		<string>multicolor</string>
 	</array>
 	<key>homepod.mini.and.appletv.rtl</key>
 	<array>
@@ -22780,6 +22931,177 @@
 	<key>homepod.mini.fill</key>
 	<array>
 		<string>devices</string>
+	</array>
+	<key>homeview</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.and.appletv</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.and.appletv.rtl</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.and.arrow.forward</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.and.homepod</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.and.homepod.fill</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.and.homepod.mini</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.and.homepod.mini.fill</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.and.homeview</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.and.speaker</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.and.speaker.fill</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.badge.checkmark</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.badge.exclamationmark</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.badge.minus</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.badge.plus</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.badge.questionmark</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.badge.questionmark.ar</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.badge.xmark</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.slash</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.wall.mounted</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.wall.mounted.and.arrow.forward</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.wall.mounted.and.homeview</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.wall.mounted.and.homeview.wall.mounted</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.wall.mounted.badge.checkmark</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.wall.mounted.badge.exclamationmark</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.wall.mounted.badge.minus</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.wall.mounted.badge.plus</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.wall.mounted.badge.questionmark</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.wall.mounted.badge.questionmark.ar</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.wall.mounted.badge.xmark</key>
+	<array>
+		<string>devices</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>homeview.wall.mounted.slash</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
 	</array>
 	<key>horn</key>
 	<array>
@@ -24390,6 +24712,12 @@
 	<array>
 		<string>textformatting</string>
 	</array>
+	<key>kettlebell</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
+	</array>
 	<key>key</key>
 	<array>
 		<string>automotive</string>
@@ -25090,6 +25418,12 @@
 		<string>editing</string>
 		<string>objectsandtools</string>
 	</array>
+	<key>lat.pulldown.machine</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
+	</array>
 	<key>latch.2.case</key>
 	<array>
 		<string>objectsandtools</string>
@@ -25705,6 +26039,14 @@
 		<string>multicolor</string>
 		<string>textformatting</string>
 	</array>
+	<key>list.bullet.page</key>
+	<array>
+		<string>whatsnew</string>
+	</array>
+	<key>list.bullet.page.fill</key>
+	<array>
+		<string>whatsnew</string>
+	</array>
 	<key>list.bullet.rectangle.fill</key>
 	<array>
 		<string>multicolor</string>
@@ -26278,6 +26620,13 @@
 		<string>human</string>
 		<string>multicolor</string>
 	</array>
+	<key>lungs.and.heart.fill</key>
+	<array>
+		<string>health</string>
+		<string>human</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
 	<key>lungs.fill</key>
 	<array>
 		<string>health</string>
@@ -26346,6 +26695,11 @@
 	<key>macbook.and.applewatch</key>
 	<array>
 		<string>devices</string>
+	</array>
+	<key>macbook.and.homeview</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
 	</array>
 	<key>macbook.and.ipad</key>
 	<array>
@@ -27837,6 +28191,7 @@
 	<key>music.note.house.fill</key>
 	<array>
 		<string>media</string>
+		<string>multicolor</string>
 	</array>
 	<key>music.note.square.stack.fill</key>
 	<array>
@@ -27849,6 +28204,7 @@
 	<key>music.note.tv.fill</key>
 	<array>
 		<string>devices</string>
+		<string>multicolor</string>
 	</array>
 	<key>music.pages.fill</key>
 	<array>
@@ -30585,6 +30941,18 @@
 		<string>math</string>
 		<string>multicolor</string>
 	</array>
+	<key>plyometric.box</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
+	</array>
+	<key>plyometric.box.fill</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
+	</array>
 	<key>point.3.connected.trianglepath.dotted</key>
 	<array>
 		<string>multicolor</string>
@@ -31201,6 +31569,12 @@
 	<key>projective</key>
 	<array>
 		<string>keyboard</string>
+	</array>
+	<key>pullup.bar</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
 	</array>
 	<key>purchased.circle</key>
 	<array>
@@ -31928,6 +32302,16 @@
 	<array>
 		<string>cameraandphotos</string>
 	</array>
+	<key>reference.image</key>
+	<array>
+		<string>cameraandphotos</string>
+		<string>whatsnew</string>
+	</array>
+	<key>reference.image.fill</key>
+	<array>
+		<string>cameraandphotos</string>
+		<string>whatsnew</string>
+	</array>
 	<key>refrigerator</key>
 	<array>
 		<string>home</string>
@@ -32011,6 +32395,12 @@
 		<string>arrows</string>
 		<string>media</string>
 		<string>multicolor</string>
+	</array>
+	<key>resistance.band</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
 	</array>
 	<key>restart.circle</key>
 	<array>
@@ -33997,6 +34387,12 @@
 		<string>cameraandphotos</string>
 		<string>whatsnew</string>
 	</array>
+	<key>squat.rack</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
+	</array>
 	<key>stairs</key>
 	<array>
 		<string>home</string>
@@ -34677,6 +35073,12 @@
 	<key>suspension.shock</key>
 	<array>
 		<string>automotive</string>
+	</array>
+	<key>suspension.trainer</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
 	</array>
 	<key>suv.side</key>
 	<array>
@@ -35511,6 +35913,15 @@
 	<key>text.redaction</key>
 	<array>
 		<string>textformatting</string>
+	</array>
+	<key>text.short.and.text.long.rectangle</key>
+	<array>
+		<string>whatsnew</string>
+	</array>
+	<key>text.short.and.text.long.rectangle.fill</key>
+	<array>
+		<string>multicolor</string>
+		<string>whatsnew</string>
 	</array>
 	<key>text.square.filled</key>
 	<array>
@@ -37499,6 +37910,11 @@
 	<array>
 		<string>devices</string>
 	</array>
+	<key>tv.and.homeview</key>
+	<array>
+		<string>devices</string>
+		<string>whatsnew</string>
+	</array>
 	<key>tv.and.mediabox</key>
 	<array>
 		<string>devices</string>
@@ -37619,6 +38035,12 @@
 	<key>underline.double</key>
 	<array>
 		<string>textformatting</string>
+	</array>
+	<key>utility.bench.angled</key>
+	<array>
+		<string>fitness</string>
+		<string>objectsandtools</string>
+		<string>whatsnew</string>
 	</array>
 	<key>v.circle</key>
 	<array>
@@ -37824,6 +38246,18 @@
 	<array>
 		<string>communication</string>
 		<string>multicolor</string>
+	</array>
+	<key>video.trianglebadge.exclamationmark</key>
+	<array>
+		<string>communication</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
+	</array>
+	<key>video.trianglebadge.exclamationmark.fill</key>
+	<array>
+		<string>communication</string>
+		<string>multicolor</string>
+		<string>whatsnew</string>
 	</array>
 	<key>videoprojector</key>
 	<array>
@@ -38836,7 +39270,6 @@
 	</array>
 	<key>xmark.circle.badge.airplane.fill</key>
 	<array>
-		<string>multicolor</string>
 		<string>transportation</string>
 	</array>
 	<key>xmark.circle.fill</key>

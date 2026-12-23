@@ -961,6 +961,10 @@
 	<array>
 		<string>sports</string>
 	</array>
+	<key>anchored.barbell</key>
+	<array>
+		<string>sports</string>
+	</array>
 	<key>ant</key>
 	<array>
 		<string>animals</string>
@@ -2059,6 +2063,10 @@
 	<array>
 		<string>medical</string>
 	</array>
+	<key>barbell</key>
+	<array>
+		<string>sports</string>
+	</array>
 	<key>barcode.viewfinder</key>
 	<array>
 		<string>scan bar code</string>
@@ -2113,6 +2121,12 @@
 	<key>basketball.fill</key>
 	<array>
 		<string>sports</string>
+	</array>
+	<key>beats.360</key>
+	<array>
+		<string>audio</string>
+		<string>sound</string>
+		<string>speaker</string>
 	</array>
 	<key>beats.earphones</key>
 	<array>
@@ -2764,6 +2778,10 @@
 	<key>building.columns.circle.fill</key>
 	<array>
 		<string>library</string>
+	</array>
+	<key>cable.pulley.machine</key>
+	<array>
+		<string>sports</string>
 	</array>
 	<key>calendar</key>
 	<array>
@@ -3875,6 +3893,10 @@
 		<string>padlock</string>
 		<string>unlock</string>
 	</array>
+	<key>core.chair</key>
+	<array>
+		<string>sports</string>
+	</array>
 	<key>cpu</key>
 	<array>
 		<string>chip</string>
@@ -4036,6 +4058,10 @@
 		<string>coffee</string>
 		<string>drink</string>
 		<string>tea</string>
+	</array>
+	<key>curl.bar</key>
+	<array>
+		<string>sports</string>
 	</array>
 	<key>danishkronesign</key>
 	<array>
@@ -4585,6 +4611,14 @@
 	<array>
 		<string>sports</string>
 	</array>
+	<key>dumbbell.adjustable</key>
+	<array>
+		<string>sports</string>
+	</array>
+	<key>dumbbell.adjustable.fill</key>
+	<array>
+		<string>sports</string>
+	</array>
 	<key>dumbbell.fill</key>
 	<array>
 		<string>sports</string>
@@ -4804,6 +4838,14 @@
 		<string>more</string>
 		<string>overflow</string>
 		<string>…</string>
+	</array>
+	<key>emoji.face.grinning</key>
+	<array>
+		<string>smile</string>
+	</array>
+	<key>emoji.face.grinning.inverse</key>
+	<array>
+		<string>smile</string>
 	</array>
 	<key>engine.combustion.badge.exclamationmark</key>
 	<array>
@@ -5265,6 +5307,14 @@
 	<array>
 		<string>warning</string>
 	</array>
+	<key>exclamationmark.video</key>
+	<array>
+		<string>facetime</string>
+	</array>
+	<key>exclamationmark.video.fill</key>
+	<array>
+		<string>facetime</string>
+	</array>
 	<key>exclamationmark.warninglight</key>
 	<array>
 		<string>!</string>
@@ -5278,6 +5328,10 @@
 		<string>error</string>
 		<string>light</string>
 		<string>warning</string>
+	</array>
+	<key>extension.bench</key>
+	<array>
+		<string>sports</string>
 	</array>
 	<key>externaldrive.badge.exclamationmark</key>
 	<array>
@@ -9306,6 +9360,42 @@
 		<string>sound</string>
 		<string>speaker</string>
 	</array>
+	<key>homeview.and.homepod</key>
+	<array>
+		<string>audio</string>
+		<string>sound</string>
+		<string>speaker</string>
+	</array>
+	<key>homeview.and.homepod.fill</key>
+	<array>
+		<string>audio</string>
+		<string>sound</string>
+		<string>speaker</string>
+	</array>
+	<key>homeview.and.homepod.mini</key>
+	<array>
+		<string>audio</string>
+		<string>sound</string>
+		<string>speaker</string>
+	</array>
+	<key>homeview.and.homepod.mini.fill</key>
+	<array>
+		<string>audio</string>
+		<string>sound</string>
+		<string>speaker</string>
+	</array>
+	<key>homeview.and.speaker</key>
+	<array>
+		<string>audio</string>
+		<string>sound</string>
+		<string>speaker</string>
+	</array>
+	<key>homeview.and.speaker.fill</key>
+	<array>
+		<string>audio</string>
+		<string>sound</string>
+		<string>speaker</string>
+	</array>
 	<key>hourglass.badge.plus</key>
 	<array>
 		<string>add</string>
@@ -9699,6 +9789,10 @@
 	<array>
 		<string>medical</string>
 	</array>
+	<key>kettlebell</key>
+	<array>
+		<string>sports</string>
+	</array>
 	<key>key</key>
 	<array>
 		<string>password</string>
@@ -9953,6 +10047,10 @@
 	<key>laser.burst</key>
 	<array>
 		<string>party</string>
+	</array>
+	<key>lat.pulldown.machine</key>
+	<array>
+		<string>sports</string>
 	</array>
 	<key>lessthan</key>
 	<array>
@@ -13105,6 +13203,14 @@
 		<string>add</string>
 		<string>remove</string>
 	</array>
+	<key>plyometric.box</key>
+	<array>
+		<string>sports</string>
+	</array>
+	<key>plyometric.box.fill</key>
+	<array>
+		<string>sports</string>
+	</array>
 	<key>point.and.arrow.3.forward</key>
 	<array>
 		<string>reminders</string>
@@ -13755,6 +13861,10 @@
 	<array>
 		<string>enter</string>
 	</array>
+	<key>pullup.bar</key>
+	<array>
+		<string>sports</string>
+	</array>
 	<key>qrcode.viewfinder</key>
 	<array>
 		<string>scan qr code</string>
@@ -14109,6 +14219,10 @@
 		<string>arrow</string>
 		<string>arrow.trianglehead</string>
 		<string>trianglehead</string>
+	</array>
+	<key>resistance.band</key>
+	<array>
+		<string>sports</string>
 	</array>
 	<key>restart</key>
 	<array>
@@ -15238,6 +15352,10 @@
 	<array>
 		<string>grid</string>
 	</array>
+	<key>squat.rack</key>
+	<array>
+		<string>sports</string>
+	</array>
 	<key>star</key>
 	<array>
 		<string>favorite</string>
@@ -15586,6 +15704,10 @@
 		<string>sports</string>
 	</array>
 	<key>surfboard.fill</key>
+	<array>
+		<string>sports</string>
+	</array>
+	<key>suspension.trainer</key>
 	<array>
 		<string>sports</string>
 	</array>
@@ -16529,6 +16651,10 @@
 	<array>
 		<string>%</string>
 	</array>
+	<key>utility.bench.angled</key>
+	<array>
+		<string>sports</string>
+	</array>
 	<key>video</key>
 	<array>
 		<string>facetime</string>
@@ -16640,6 +16766,14 @@
 		<string>facetime</string>
 	</array>
 	<key>video.square.fill</key>
+	<array>
+		<string>facetime</string>
+	</array>
+	<key>video.trianglebadge.exclamationmark</key>
+	<array>
+		<string>facetime</string>
+	</array>
+	<key>video.trianglebadge.exclamationmark.fill</key>
 	<array>
 		<string>facetime</string>
 	</array>

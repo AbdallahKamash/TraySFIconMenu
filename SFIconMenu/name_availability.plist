@@ -2250,6 +2250,8 @@
 		<string>2024</string>
 		<key>amplifier</key>
 		<string>2020</string>
+		<key>anchored.barbell</key>
+		<string>2026.3</string>
 		<key>angle</key>
 		<string>2022</string>
 		<key>ant</key>
@@ -2472,6 +2474,14 @@
 		<string>2020</string>
 		<key>applewatch.watchface</key>
 		<string>2020</string>
+		<key>apps.homeview</key>
+		<string>2026.3</string>
+		<key>apps.homeview.badge.paintbrush</key>
+		<string>2026.3</string>
+		<key>apps.homeview.wall.mounted</key>
+		<string>2026.3</string>
+		<key>apps.homeview.wall.mounted.badge.paintbrush</key>
+		<string>2026.3</string>
 		<key>apps.ipad</key>
 		<string>2020</string>
 		<key>apps.ipad.badge.checkmark</key>
@@ -3056,6 +3066,10 @@
 		<string>2024</string>
 		<key>arrow.trianglehead.counterclockwise.rotate.90</key>
 		<string>2024</string>
+		<key>arrow.trianglehead.down.backward.viewfinder</key>
+		<string>2026.3</string>
+		<key>arrow.trianglehead.down.forward.viewfinder</key>
+		<string>2026.3</string>
 		<key>arrow.trianglehead.down.left.viewfinder</key>
 		<string>2026.2</string>
 		<key>arrow.trianglehead.down.right.viewfinder</key>
@@ -3096,6 +3110,10 @@
 		<string>2024</string>
 		<key>arrow.trianglehead.up.and.down.righttriangle.up.righttriangle.down.fill</key>
 		<string>2024</string>
+		<key>arrow.trianglehead.up.backward.viewfinder</key>
+		<string>2026.3</string>
+		<key>arrow.trianglehead.up.forward.viewfinder</key>
+		<string>2026.3</string>
 		<key>arrow.trianglehead.up.left.viewfinder</key>
 		<string>2026.2</string>
 		<key>arrow.trianglehead.up.right.viewfinder</key>
@@ -3956,6 +3974,8 @@
 		<string>2020</string>
 		<key>banknote.fill</key>
 		<string>2020</string>
+		<key>barbell</key>
+		<string>2026.3</string>
 		<key>barcode</key>
 		<string>2019</string>
 		<key>barcode.viewfinder</key>
@@ -4052,6 +4072,8 @@
 		<string>2022</string>
 		<key>beach.umbrella.fill</key>
 		<string>2022</string>
+		<key>beats.360</key>
+		<string>2026.3</string>
 		<key>beats.earphones</key>
 		<string>2021</string>
 		<key>beats.fit.pro</key>
@@ -4718,6 +4740,8 @@
 		<string>2023</string>
 		<key>cable.connector.video</key>
 		<string>2024.1</string>
+		<key>cable.pulley.machine</key>
+		<string>2026.3</string>
 		<key>cablecar</key>
 		<string>2021</string>
 		<key>cablecar.fill</key>
@@ -6994,6 +7018,8 @@
 		<string>2022</string>
 		<key>cooktop.fill</key>
 		<string>2022</string>
+		<key>core.chair</key>
+		<string>2026.3</string>
 		<key>cpu</key>
 		<string>2020</string>
 		<key>cpu.fill</key>
@@ -7124,6 +7150,8 @@
 		<string>2021</string>
 		<key>cup.and.saucer.fill</key>
 		<string>2021</string>
+		<key>curl.bar</key>
+		<string>2026.3</string>
 		<key>curlybraces</key>
 		<string>2020</string>
 		<key>curlybraces.square</key>
@@ -7246,6 +7274,8 @@
 		<string>2019</string>
 		<key>desktopcomputer.and.arrow.down</key>
 		<string>2021</string>
+		<key>desktopcomputer.and.homeview</key>
+		<string>2026.3</string>
 		<key>desktopcomputer.and.macbook</key>
 		<string>2024</string>
 		<key>desktopcomputer.badge.checkmark</key>
@@ -7824,6 +7854,10 @@
 		<string>2024</string>
 		<key>dumbbell</key>
 		<string>2022</string>
+		<key>dumbbell.adjustable</key>
+		<string>2026.3</string>
+		<key>dumbbell.adjustable.fill</key>
+		<string>2026.3</string>
 		<key>dumbbell.fill</key>
 		<string>2022</string>
 		<key>e.circle</key>
@@ -7840,6 +7874,10 @@
 		<string>2021</string>
 		<key>ear.badge.checkmark</key>
 		<string>2020</string>
+		<key>ear.badge.heart</key>
+		<string>2026.3</string>
+		<key>ear.badge.heart.fill</key>
+		<string>2026.3</string>
 		<key>ear.badge.waveform</key>
 		<string>2023</string>
 		<key>ear.fill</key>
@@ -7942,6 +7980,10 @@
 		<string>2021</string>
 		<key>ellipsis.viewfinder</key>
 		<string>2022.1</string>
+		<key>emoji.face.grinning</key>
+		<string>2026.3</string>
+		<key>emoji.face.grinning.inverse</key>
+		<string>2026.3</string>
 		<key>engine.combustion</key>
 		<string>2022.1</string>
 		<key>engine.combustion.badge.exclamationmark</key>
@@ -8276,12 +8318,18 @@
 		<string>2024.2</string>
 		<key>exclamationmark.triangle.text.page.rtl</key>
 		<string>2024.2</string>
+		<key>exclamationmark.video</key>
+		<string>2026.3</string>
+		<key>exclamationmark.video.fill</key>
+		<string>2026.3</string>
 		<key>exclamationmark.viewfinder</key>
 		<string>2026</string>
 		<key>exclamationmark.warninglight</key>
 		<string>2023</string>
 		<key>exclamationmark.warninglight.fill</key>
 		<string>2023</string>
+		<key>extension.bench</key>
+		<string>2026.3</string>
 		<key>externaldrive</key>
 		<string>2020</string>
 		<key>externaldrive.badge.checkmark</key>
@@ -10484,6 +10532,8 @@
 		<string>2020</string>
 		<key>homepod.2</key>
 		<string>2020</string>
+		<key>homepod.2.and.homepod.mini.2.and.appletv.fill</key>
+		<string>2026.3</string>
 		<key>homepod.2.badge.checkmark</key>
 		<string>2026</string>
 		<key>homepod.2.badge.checkmark.fill</key>
@@ -10644,6 +10694,68 @@
 		<string>2022</string>
 		<key>homepodmini.fill</key>
 		<string>2020.2</string>
+		<key>homeview</key>
+		<string>2026.3</string>
+		<key>homeview.and.appletv</key>
+		<string>2026.3</string>
+		<key>homeview.and.appletv.rtl</key>
+		<string>2026.3</string>
+		<key>homeview.and.arrow.forward</key>
+		<string>2026.3</string>
+		<key>homeview.and.homepod</key>
+		<string>2026.3</string>
+		<key>homeview.and.homepod.fill</key>
+		<string>2026.3</string>
+		<key>homeview.and.homepod.mini</key>
+		<string>2026.3</string>
+		<key>homeview.and.homepod.mini.fill</key>
+		<string>2026.3</string>
+		<key>homeview.and.homeview</key>
+		<string>2026.3</string>
+		<key>homeview.and.speaker</key>
+		<string>2026.3</string>
+		<key>homeview.and.speaker.fill</key>
+		<string>2026.3</string>
+		<key>homeview.badge.checkmark</key>
+		<string>2026.3</string>
+		<key>homeview.badge.exclamationmark</key>
+		<string>2026.3</string>
+		<key>homeview.badge.minus</key>
+		<string>2026.3</string>
+		<key>homeview.badge.plus</key>
+		<string>2026.3</string>
+		<key>homeview.badge.questionmark</key>
+		<string>2026.3</string>
+		<key>homeview.badge.questionmark.ar</key>
+		<string>2026.3</string>
+		<key>homeview.badge.xmark</key>
+		<string>2026.3</string>
+		<key>homeview.slash</key>
+		<string>2026.3</string>
+		<key>homeview.wall.mounted</key>
+		<string>2026.3</string>
+		<key>homeview.wall.mounted.and.arrow.forward</key>
+		<string>2026.3</string>
+		<key>homeview.wall.mounted.and.homeview</key>
+		<string>2026.3</string>
+		<key>homeview.wall.mounted.and.homeview.wall.mounted</key>
+		<string>2026.3</string>
+		<key>homeview.wall.mounted.badge.checkmark</key>
+		<string>2026.3</string>
+		<key>homeview.wall.mounted.badge.exclamationmark</key>
+		<string>2026.3</string>
+		<key>homeview.wall.mounted.badge.minus</key>
+		<string>2026.3</string>
+		<key>homeview.wall.mounted.badge.plus</key>
+		<string>2026.3</string>
+		<key>homeview.wall.mounted.badge.questionmark</key>
+		<string>2026.3</string>
+		<key>homeview.wall.mounted.badge.questionmark.ar</key>
+		<string>2026.3</string>
+		<key>homeview.wall.mounted.badge.xmark</key>
+		<string>2026.3</string>
+		<key>homeview.wall.mounted.slash</key>
+		<string>2026.3</string>
 		<key>horn</key>
 		<string>2023</string>
 		<key>horn.blast</key>
@@ -11564,6 +11676,8 @@
 		<string>2019</string>
 		<key>kashida.arabic</key>
 		<string>2023</string>
+		<key>kettlebell</key>
+		<string>2026.3</string>
 		<key>key</key>
 		<string>2020</string>
 		<key>key.2.on.ring</key>
@@ -11880,6 +11994,8 @@
 		<string>2023</string>
 		<key>lasso.sparkles</key>
 		<string>2020</string>
+		<key>lat.pulldown.machine</key>
+		<string>2026.3</string>
 		<key>latch.2.case</key>
 		<string>2020</string>
 		<key>latch.2.case.fill</key>
@@ -12436,6 +12552,8 @@
 		<string>2020</string>
 		<key>lungs</key>
 		<string>2020</string>
+		<key>lungs.and.heart.fill</key>
+		<string>2026.3</string>
 		<key>lungs.fill</key>
 		<string>2020</string>
 		<key>m.circle</key>
@@ -12466,6 +12584,8 @@
 		<string>2023</string>
 		<key>macbook.and.applewatch</key>
 		<string>2024</string>
+		<key>macbook.and.homeview</key>
+		<string>2026.3</string>
 		<key>macbook.and.ipad</key>
 		<string>2022.1</string>
 		<key>macbook.and.iphone</key>
@@ -14518,6 +14638,10 @@
 		<string>2019</string>
 		<key>plusminus.circle.fill</key>
 		<string>2019</string>
+		<key>plyometric.box</key>
+		<string>2026.3</string>
+		<key>plyometric.box.fill</key>
+		<string>2026.3</string>
 		<key>point.3.connected.trianglepath.dotted</key>
 		<string>2021</string>
 		<key>point.3.filled.connected.trianglepath.dotted</key>
@@ -14840,6 +14964,8 @@
 		<string>2024</string>
 		<key>projective</key>
 		<string>2019</string>
+		<key>pullup.bar</key>
+		<string>2026.3</string>
 		<key>purchased</key>
 		<string>2019</string>
 		<key>purchased.circle</key>
@@ -15574,6 +15700,10 @@
 		<string>2021</string>
 		<key>rectangle.trailingthird.inset.filled</key>
 		<string>2021</string>
+		<key>reference.image</key>
+		<string>2026.3</string>
+		<key>reference.image.fill</key>
+		<string>2026.3</string>
 		<key>refrigerator</key>
 		<string>2022</string>
 		<key>refrigerator.fill</key>
@@ -15606,6 +15736,8 @@
 		<string>2020.1</string>
 		<key>repeat.circle.fill</key>
 		<string>2020.1</string>
+		<key>resistance.band</key>
+		<string>2026.3</string>
 		<key>restart</key>
 		<string>2020</string>
 		<key>restart.circle</key>
@@ -16844,6 +16976,8 @@
 		<string>2020</string>
 		<key>squareshape.squareshape.dotted</key>
 		<string>2023</string>
+		<key>squat.rack</key>
+		<string>2026.3</string>
 		<key>stairs</key>
 		<string>2022</string>
 		<key>star</key>
@@ -17156,6 +17290,8 @@
 		<string>2023</string>
 		<key>suspension.shock</key>
 		<string>2024</string>
+		<key>suspension.trainer</key>
+		<string>2026.3</string>
 		<key>suv.side</key>
 		<string>2022.1</string>
 		<key>suv.side.air.circulate</key>
@@ -17604,6 +17740,10 @@
 		<string>2024</string>
 		<key>text.redaction</key>
 		<string>2020</string>
+		<key>text.short.and.text.long.rectangle</key>
+		<string>2026.3</string>
+		<key>text.short.and.text.long.rectangle.fill</key>
+		<string>2026.3</string>
 		<key>text.square.filled</key>
 		<string>2025</string>
 		<key>text.viewfinder</key>
@@ -18534,6 +18674,8 @@
 		<string>2019</string>
 		<key>tv.and.hifispeaker.fill</key>
 		<string>2020</string>
+		<key>tv.and.homeview</key>
+		<string>2026.3</string>
 		<key>tv.and.mediabox</key>
 		<string>2020.1</string>
 		<key>tv.and.mediabox.fill</key>
@@ -18594,6 +18736,8 @@
 		<string>2019</string>
 		<key>underline.double</key>
 		<string>2025</string>
+		<key>utility.bench.angled</key>
+		<string>2026.3</string>
 		<key>v.circle</key>
 		<string>2019</string>
 		<key>v.circle.fill</key>
@@ -18684,6 +18828,10 @@
 		<string>2021</string>
 		<key>video.square.fill</key>
 		<string>2021</string>
+		<key>video.trianglebadge.exclamationmark</key>
+		<string>2026.3</string>
+		<key>video.trianglebadge.exclamationmark.fill</key>
+		<string>2026.3</string>
 		<key>videoprojector</key>
 		<string>2022</string>
 		<key>videoprojector.fill</key>
@@ -19655,6 +19803,19 @@
 			<string>27.2</string>
 			<key>watchOS</key>
 			<string>27.2</string>
+		</dict>
+		<key>2026.3</key>
+		<dict>
+			<key>iOS</key>
+			<string>27.3</string>
+			<key>macOS</key>
+			<string>27.3</string>
+			<key>tvOS</key>
+			<string>27.3</string>
+			<key>visionOS</key>
+			<string>27.3</string>
+			<key>watchOS</key>
+			<string>27.3</string>
 		</dict>
 	</dict>
 </dict>
