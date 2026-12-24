@@ -10,6 +10,8 @@ SF Icon Menu is a small, fast macOS app for browsing, searching and copying SF S
 
 ![Inline insert in Xcode: press ⇧⌘T, type, and the symbol is typed into your code](docs/inline-insert-demo.gif)
 
+**[See SF Icon Menu in my portfolio](https://abdallah.ly/work/sf-icon-menu)**, with a video and more screenshots.
+
 ## Contents
 
 - [Install](#install)
@@ -28,7 +30,7 @@ SF Icon Menu is a small, fast macOS app for browsing, searching and copying SF S
 3. Open it. A short welcome tour shows you around.
 
 > [!NOTE]
-> **Beta builds aren't notarized yet.** The first time you open the app, macOS will block it. Right-click the app and choose **Open**, or go to **System Settings → Privacy & Security** and click **Open Anyway**. You only need to do this once.
+> **Beta builds aren't notarized yet.** The first time you open the app, macOS will block it. Close that message, go to **System Settings → Privacy & Security**, scroll down to **Security** and click **Open Anyway**. The button stays there for about an hour after you try to open the app. You only need to do this once.
 
 <details>
 <summary><b>Upgrading from SF Icons Tray Menu (Beta 4 or earlier)</b></summary>
@@ -175,7 +177,7 @@ To update to a newer SF Symbols release, copy the files listed above from `/Appl
 
 SF Icon Menu works completely offline. It doesn't collect, store, or send any data. The only time it touches the internet is when you click a link in the About window.
 
-Inline insert uses Accessibility access only to find your text cursor, read the name of the open file, and type the chosen symbol. Because macOS doesn't allow this inside the App Sandbox, the app is not sandboxed.
+Inline insert uses Accessibility access to find your text cursor, read the name of the open file, and read up to 60 characters before the cursor, so it knows whether to add quotes. It inserts the symbol by pasting it, then puts your clipboard back (you can turn that off in Settings). None of this is saved or sent. Because macOS doesn't allow this inside the App Sandbox, the app is not sandboxed.
 
 ## Support
 
@@ -183,11 +185,11 @@ Found a bug or have an idea? [Open an issue](https://github.com/kmshiii/TraySFIc
 
 ## License
 
-Copyright © 2026 Abdallah Kamash. **All rights reserved.**
+SF Icon Menu is open source under the [MIT License](LICENSE). You're welcome to use, change and share the code, as long as you keep the copyright notice.
 
-This code is not open source. You may not use, copy, modify or distribute any
-part of it without written permission from me. You are welcome to
-download and use the published releases. See [LICENSE](LICENSE).
+One friendly request: if you plan to use most of the code to make something similar, please ask me first at [me@abdallah.ly](mailto:me@abdallah.ly). It's a courtesy, not a condition of the license, and I'd love to see what you're making.
+
+The MIT License covers my code only. The SF Symbols data files in `SFIconMenu/` come from Apple and stay under Apple's license terms.
 
 ## Acknowledgments
 
